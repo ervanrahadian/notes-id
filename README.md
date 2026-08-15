@@ -1,33 +1,41 @@
-# Welcome to NOTES.ID: Notes Your Future
+# Notes.id — Notes Your Future
 
-Hosting URL: [NOTES.ID: Notes Your Future](https://notesid.web.app/).
+Hosting URL: [Notes.id](https://notesid.web.app/).
 
-## Tech Stacks
+## Tech stack
 
-- React.js v18.2.0 (Hooks)
-- Font Awesome v6.1.1
-- Firebase v9.8.4
-- Node.js v18.4.0
-- Npm v8.12.1
+- React 19.2.8
+- Vite 7
+- TypeScript
+- Tailwind CSS 4
+- Motion
+- React Icons
+- Firebase Hosting
 
 ## Features
 
-- Create Notes
-- List Notes
-- Update Notes
-- Update Notes Status
-- Delete Notes
+- Create notes
+- List notes
+- Edit notes
+- Update note status (In Progress / Done)
+- Delete notes
+- Export / import notes as JSON (merge or replace)
+- Offline-friendly PWA shell
 
-## Performances
+## Scripts
 
-<img src="almost-perfect-score.png" alt="perfect-score">
+### `npm run dev`
 
-<img src="performance.png" alt="performance">
+Starts the local Vite dev server.
 
-### `npm start`
+### `npm run build`
 
-Runs the app in the local mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Type-checks and builds the production bundle into `dist/`.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### `npm run preview`
+
+Serves the production build locally.
+
+### `npm run deploy`
+
+Builds and deploys to Firebase Hosting.

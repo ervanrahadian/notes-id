@@ -1,33 +1,28 @@
-let CACHE_NAME = "pwa-task-manager";
-let urlsToCache = ["/", "/completed"];
+let CACHE_NAME = "notes-id-v2";
+let urlsToCache = ["/", "/index.html"];
 
-// Install a service worker
 self.addEventListener("install", (event) => {
-  // Perform install steps
   event.waitUntil(
-    caches.open(CACHE_NAME).then(function (cache) {
-      console.log("Opened cache");
+    caches.open(CACHE_NAME).then((cache) => {
       return cache.addAll(urlsToCache);
-    })
+    }),
   );
+  self.skipWaiting();
 });
 
-// Cache and return requests
 self.addEventListener("fetch", (event) => {
   event.respondWith(
-    caches.match(event.request).then(function (response) {
-      // Cache hit - return response
+    caches.match(event.request).then((response) => {
       if (response) {
         return response;
       }
       return fetch(event.request);
-    })
+    }),
   );
 });
 
-// Update a service worker
 self.addEventListener("activate", (event) => {
-  let cacheWhitelist = ["pwa-task-manager"];
+  let cacheWhitelist = [CACHE_NAME];
   event.waitUntil(
     caches.keys().then((cacheNames) => {
       return Promise.all(
@@ -35,8 +30,9 @@ self.addEventListener("activate", (event) => {
           if (cacheWhitelist.indexOf(cacheName) === -1) {
             return caches.delete(cacheName);
           }
-        })
+        }),
       );
-    })
+    }),
   );
+  self.clients.claim();
 });

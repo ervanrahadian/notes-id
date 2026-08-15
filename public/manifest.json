@@ -1,6 +1,6 @@
 {
-  "short_name": "NOTES.ID",
-  "name": "NOTES.ID: Notes Your Future",
+  "short_name": "Notes.id",
+  "name": "Notes.id: Notes Your Future",
   "icons": [
     {
       "src": "notes.ico",
@@ -21,6 +21,6 @@
   ],
   "start_url": ".",
   "display": "standalone",
-  "theme_color": "#1e90ff",
-  "background_color": "#ffffff"
+  "theme_color": "#14148c",
+  "background_color": "#f4f8ff"
 }
