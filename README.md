@@ -1,10 +1,12 @@
 # Notes.id — Notes Your Future
 
-Hosting URL: [Notes.id](https://notesid.web.app/).
+Live site: [notesid.web.app](https://notesid.web.app)
+
+Simple notes app for capturing ideas and tracking progress.
 
 ## Tech stack
 
-- React 19.2.8
+- React 19
 - Vite 7
 - TypeScript
 - Tailwind CSS 4
@@ -14,28 +16,32 @@ Hosting URL: [Notes.id](https://notesid.web.app/).
 
 ## Features
 
-- Create notes
-- List notes
-- Edit notes
-- Update note status (In Progress / Done)
-- Delete notes
+- Create, edit, and delete notes
+- Mark notes as In Progress or Done
+- Expand / collapse note editors
 - Export / import notes as JSON (merge or replace)
 - Offline-friendly PWA shell
 
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
 ## Scripts
 
-### `npm run dev`
+| Script | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server |
+| `npm run build` | Type-check and build into `dist/` |
+| `npm run preview` | Serve the production build locally |
+| `npm run lint` | Lint with ESLint |
+| `npm run deploy` | Build and deploy to Firebase Hosting |
 
-Starts the local Vite dev server.
+## Deployment
 
-### `npm run build`
-
-Type-checks and builds the production bundle into `dist/`.
-
-### `npm run preview`
-
-Serves the production build locally.
-
-### `npm run deploy`
-
-Builds and deploys to Firebase Hosting.
+```bash
+npx firebase-tools login   # first time only
+npm run deploy
+```
