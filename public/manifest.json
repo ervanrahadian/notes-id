@@ -1,22 +1,17 @@
 {
   "short_name": "Notes.id",
-  "name": "Notes.id: Notes Your Future",
+  "name": "Notes.id: Capture ideas, track progress, keep moving",
   "icons": [
+    {
+      "src": "notes.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
     {
       "src": "notes.ico",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/x-icon"
-    },
-    {
-      "src": "notes192.png",
-      "type": "image/png",
-      "sizes": "192x192"
-    },
-    {
-      "src": "notes512.png",
-      "type": "image/png",
-      "sizes": "512x512",
-      "purpose": "any maskable"
     }
   ],
   "start_url": ".",

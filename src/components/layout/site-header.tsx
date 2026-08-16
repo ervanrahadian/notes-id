@@ -17,7 +17,7 @@ export function SiteHeader() {
     >
       <nav
         aria-label="Main"
-        className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-5"
+        className="mx-auto flex h-16 w-full max-w-6xl items-center px-5"
       >
         <a
           href="#home"
@@ -26,10 +26,6 @@ export function SiteHeader() {
           <HiClipboardDocumentList className="size-6" aria-hidden />
           Notes.id
         </a>
-
-        <span className="hidden text-sm font-medium text-white/70 sm:inline">
-          Notes Your Future
-        </span>
       </nav>
     </header>
   );

@@ -50,7 +50,7 @@ export function HeroBanner({ noteCount, doneCount }: HeroBannerProps) {
           variants={item}
           className="mt-3 text-base font-medium text-white/90 sm:text-lg"
         >
-          Capture ideas, track progress, keep moving.
+          Capture ideas, track progress, keep moving
         </motion.p>
 
         <motion.p

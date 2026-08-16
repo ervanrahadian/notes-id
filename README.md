@@ -1,4 +1,4 @@
-# Notes.id — Notes Your Future
+# Notes.id: Capture ideas, track progress, keep moving
 
 Live site: [notesid.web.app](https://notesid.web.app)
 
